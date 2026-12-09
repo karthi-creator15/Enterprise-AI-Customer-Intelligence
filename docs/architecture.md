@@ -1,0 +1,7 @@
+# Architecture and operational notes
+
+FastAPI is the authenticated service boundary. SQLAlchemy stores conversation state, pending approvals, CRM mock records and audit events. ML artifacts are trained offline and loaded at inference time. The ingestion layer accepts CSV/XLSX/JSON and records enrichment failures without discarding original records. The corpus builder creates 55 synthetic mixed-format policy files for reproducible local demonstration. RAG chunks with overlap and carries filename/page/section metadata; retrieval fuses BM25-like lexical scoring and token-overlap dense proxy using Reciprocal Rank Fusion. Configure a vector database and embedding service for production semantic retrieval. Ollama is used for local generation and can provide embeddings; if unavailable, deterministic fallbacks keep endpoints runnable.
+
+The agent implements a bounded ReAct-style Thought/Action/Observation trace. Tools are schema-described. Sales query, RAG, NLP prediction, HTTPS API fetch, mock email, mock CRM update and summary report are exposed. Write/send operations are never executed during planning: they create pending actions, and only a separate human approval endpoint resolves them. Mock email approval records approval but deliberately does not send email.
+
+Rate limiting is in-memory per process; use Redis-backed distributed limits in multi-worker production. API-key authentication is suitable for assessment demonstration; production should use OAuth/OIDC, key rotation and tenant-scoped authorization.

@@ -1,0 +1,501 @@
+ticket_id,text,category
+T0000,The login page crashes and I cannot access my account Reference 0,Technical
+T0001,URGENT service outage: our team cannot work Reference 1,Technical
+T0002,"I was charged twice for my invoice, please refund ₹1200 Reference 2",Billing
+T0003,"Thanks, your support team was excellent Reference 3",General
+T0004,"Thanks, your support team was excellent Reference 4",General
+T0005,"Thanks, your support team was excellent Reference 5",General
+T0006,Please cancel my subscription before renewal Reference 6,Account
+T0007,The login page crashes and I cannot access my account Reference 7,Technical
+T0008,"I was charged twice for my invoice, please refund ₹1200 Reference 8",Billing
+T0009,"I was charged twice for my invoice, please refund ₹1200 Reference 9",Billing
+T0010,Please cancel my subscription before renewal Reference 10,Account
+T0011,The app has a bug when exporting reports Reference 11,Technical
+T0012,"Thanks, your support team was excellent Reference 12",General
+T0013,I forgot my password and need a reset Reference 13,Technical
+T0014,My payment failed but money was deducted Reference 14,Billing
+T0015,"I was charged twice for my invoice, please refund ₹1200 Reference 15",Billing
+T0016,I forgot my password and need a reset Reference 16,Technical
+T0017,URGENT service outage: our team cannot work Reference 17,Technical
+T0018,My payment failed but money was deducted Reference 18,Billing
+T0019,The login page crashes and I cannot access my account Reference 19,Technical
+T0020,URGENT service outage: our team cannot work Reference 20,Technical
+T0021,My payment failed but money was deducted Reference 21,Billing
+T0022,"I was charged twice for my invoice, please refund ₹1200 Reference 22",Billing
+T0023,Please cancel my subscription before renewal Reference 23,Account
+T0024,"I was charged twice for my invoice, please refund ₹1200 Reference 24",Billing
+T0025,"I was charged twice for my invoice, please refund ₹1200 Reference 25",Billing
+T0026,"I was charged twice for my invoice, please refund ₹1200 Reference 26",Billing
+T0027,I forgot my password and need a reset Reference 27,Technical
+T0028,Please cancel my subscription before renewal Reference 28,Account
+T0029,The app has a bug when exporting reports Reference 29,Technical
+T0030,Please cancel my subscription before renewal Reference 30,Account
+T0031,I forgot my password and need a reset Reference 31,Technical
+T0032,URGENT service outage: our team cannot work Reference 32,Technical
+T0033,The app has a bug when exporting reports Reference 33,Technical
+T0034,URGENT service outage: our team cannot work Reference 34,Technical
+T0035,"I was charged twice for my invoice, please refund ₹1200 Reference 35",Billing
+T0036,Please cancel my subscription before renewal Reference 36,Account
+T0037,Please cancel my subscription before renewal Reference 37,Account
+T0038,I forgot my password and need a reset Reference 38,Technical
+T0039,My payment failed but money was deducted Reference 39,Billing
+T0040,"I was charged twice for my invoice, please refund ₹1200 Reference 40",Billing
+T0041,"Thanks, your support team was excellent Reference 41",General
+T0042,The app has a bug when exporting reports Reference 42,Technical
+T0043,The login page crashes and I cannot access my account Reference 43,Technical
+T0044,URGENT service outage: our team cannot work Reference 44,Technical
+T0045,Please cancel my subscription before renewal Reference 45,Account
+T0046,"Thanks, your support team was excellent Reference 46",General
+T0047,Please cancel my subscription before renewal Reference 47,Account
+T0048,The app has a bug when exporting reports Reference 48,Technical
+T0049,I forgot my password and need a reset Reference 49,Technical
+T0050,URGENT service outage: our team cannot work Reference 50,Technical
+T0051,My payment failed but money was deducted Reference 51,Billing
+T0052,URGENT service outage: our team cannot work Reference 52,Technical
+T0053,I forgot my password and need a reset Reference 53,Technical
+T0054,The app has a bug when exporting reports Reference 54,Technical
+T0055,I forgot my password and need a reset Reference 55,Technical
+T0056,"I was charged twice for my invoice, please refund ₹1200 Reference 56",Billing
+T0057,I forgot my password and need a reset Reference 57,Technical
+T0058,The login page crashes and I cannot access my account Reference 58,Technical
+T0059,The app has a bug when exporting reports Reference 59,Technical
+T0060,Please cancel my subscription before renewal Reference 60,Account
+T0061,Please cancel my subscription before renewal Reference 61,Account
+T0062,The app has a bug when exporting reports Reference 62,Technical
+T0063,Please cancel my subscription before renewal Reference 63,Account
+T0064,The app has a bug when exporting reports Reference 64,Technical
+T0065,The app has a bug when exporting reports Reference 65,Technical
+T0066,My payment failed but money was deducted Reference 66,Billing
+T0067,The app has a bug when exporting reports Reference 67,Technical
+T0068,My payment failed but money was deducted Reference 68,Billing
+T0069,I forgot my password and need a reset Reference 69,Technical
+T0070,The app has a bug when exporting reports Reference 70,Technical
+T0071,My payment failed but money was deducted Reference 71,Billing
+T0072,"I was charged twice for my invoice, please refund ₹1200 Reference 72",Billing
+T0073,I forgot my password and need a reset Reference 73,Technical
+T0074,The app has a bug when exporting reports Reference 74,Technical
+T0075,Please cancel my subscription before renewal Reference 75,Account
+T0076,The app has a bug when exporting reports Reference 76,Technical
+T0077,URGENT service outage: our team cannot work Reference 77,Technical
+T0078,I forgot my password and need a reset Reference 78,Technical
+T0079,The login page crashes and I cannot access my account Reference 79,Technical
+T0080,"Thanks, your support team was excellent Reference 80",General
+T0081,"I was charged twice for my invoice, please refund ₹1200 Reference 81",Billing
+T0082,URGENT service outage: our team cannot work Reference 82,Technical
+T0083,Please cancel my subscription before renewal Reference 83,Account
+T0084,URGENT service outage: our team cannot work Reference 84,Technical
+T0085,My payment failed but money was deducted Reference 85,Billing
+T0086,I forgot my password and need a reset Reference 86,Technical
+T0087,The login page crashes and I cannot access my account Reference 87,Technical
+T0088,URGENT service outage: our team cannot work Reference 88,Technical
+T0089,"I was charged twice for my invoice, please refund ₹1200 Reference 89",Billing
+T0090,URGENT service outage: our team cannot work Reference 90,Technical
+T0091,The login page crashes and I cannot access my account Reference 91,Technical
+T0092,"Thanks, your support team was excellent Reference 92",General
+T0093,My payment failed but money was deducted Reference 93,Billing
+T0094,Please cancel my subscription before renewal Reference 94,Account
+T0095,The app has a bug when exporting reports Reference 95,Technical
+T0096,"I was charged twice for my invoice, please refund ₹1200 Reference 96",Billing
+T0097,Please cancel my subscription before renewal Reference 97,Account
+T0098,I forgot my password and need a reset Reference 98,Technical
+T0099,The app has a bug when exporting reports Reference 99,Technical
+T0100,The login page crashes and I cannot access my account Reference 100,Technical
+T0101,"Thanks, your support team was excellent Reference 101",General
+T0102,"I was charged twice for my invoice, please refund ₹1200 Reference 102",Billing
+T0103,I forgot my password and need a reset Reference 103,Technical
+T0104,"I was charged twice for my invoice, please refund ₹1200 Reference 104",Billing
+T0105,I forgot my password and need a reset Reference 105,Technical
+T0106,My payment failed but money was deducted Reference 106,Billing
+T0107,"Thanks, your support team was excellent Reference 107",General
+T0108,I forgot my password and need a reset Reference 108,Technical
+T0109,My payment failed but money was deducted Reference 109,Billing
+T0110,The login page crashes and I cannot access my account Reference 110,Technical
+T0111,The app has a bug when exporting reports Reference 111,Technical
+T0112,My payment failed but money was deducted Reference 112,Billing
+T0113,"Thanks, your support team was excellent Reference 113",General
+T0114,"I was charged twice for my invoice, please refund ₹1200 Reference 114",Billing
+T0115,Please cancel my subscription before renewal Reference 115,Account
+T0116,My payment failed but money was deducted Reference 116,Billing
+T0117,The app has a bug when exporting reports Reference 117,Technical
+T0118,The app has a bug when exporting reports Reference 118,Technical
+T0119,I forgot my password and need a reset Reference 119,Technical
+T0120,The login page crashes and I cannot access my account Reference 120,Technical
+T0121,Please cancel my subscription before renewal Reference 121,Account
+T0122,"I was charged twice for my invoice, please refund ₹1200 Reference 122",Billing
+T0123,The login page crashes and I cannot access my account Reference 123,Technical
+T0124,URGENT service outage: our team cannot work Reference 124,Technical
+T0125,"Thanks, your support team was excellent Reference 125",General
+T0126,"I was charged twice for my invoice, please refund ₹1200 Reference 126",Billing
+T0127,"Thanks, your support team was excellent Reference 127",General
+T0128,Please cancel my subscription before renewal Reference 128,Account
+T0129,My payment failed but money was deducted Reference 129,Billing
+T0130,URGENT service outage: our team cannot work Reference 130,Technical
+T0131,I forgot my password and need a reset Reference 131,Technical
+T0132,I forgot my password and need a reset Reference 132,Technical
+T0133,URGENT service outage: our team cannot work Reference 133,Technical
+T0134,I forgot my password and need a reset Reference 134,Technical
+T0135,The app has a bug when exporting reports Reference 135,Technical
+T0136,"Thanks, your support team was excellent Reference 136",General
+T0137,URGENT service outage: our team cannot work Reference 137,Technical
+T0138,URGENT service outage: our team cannot work Reference 138,Technical
+T0139,My payment failed but money was deducted Reference 139,Billing
+T0140,URGENT service outage: our team cannot work Reference 140,Technical
+T0141,"I was charged twice for my invoice, please refund ₹1200 Reference 141",Billing
+T0142,The login page crashes and I cannot access my account Reference 142,Technical
+T0143,"I was charged twice for my invoice, please refund ₹1200 Reference 143",Billing
+T0144,"Thanks, your support team was excellent Reference 144",General
+T0145,My payment failed but money was deducted Reference 145,Billing
+T0146,URGENT service outage: our team cannot work Reference 146,Technical
+T0147,I forgot my password and need a reset Reference 147,Technical
+T0148,"I was charged twice for my invoice, please refund ₹1200 Reference 148",Billing
+T0149,Please cancel my subscription before renewal Reference 149,Account
+T0150,The login page crashes and I cannot access my account Reference 150,Technical
+T0151,"I was charged twice for my invoice, please refund ₹1200 Reference 151",Billing
+T0152,My payment failed but money was deducted Reference 152,Billing
+T0153,"I was charged twice for my invoice, please refund ₹1200 Reference 153",Billing
+T0154,Please cancel my subscription before renewal Reference 154,Account
+T0155,Please cancel my subscription before renewal Reference 155,Account
+T0156,I forgot my password and need a reset Reference 156,Technical
+T0157,The app has a bug when exporting reports Reference 157,Technical
+T0158,The login page crashes and I cannot access my account Reference 158,Technical
+T0159,The login page crashes and I cannot access my account Reference 159,Technical
+T0160,URGENT service outage: our team cannot work Reference 160,Technical
+T0161,The login page crashes and I cannot access my account Reference 161,Technical
+T0162,The login page crashes and I cannot access my account Reference 162,Technical
+T0163,My payment failed but money was deducted Reference 163,Billing
+T0164,URGENT service outage: our team cannot work Reference 164,Technical
+T0165,The login page crashes and I cannot access my account Reference 165,Technical
+T0166,"I was charged twice for my invoice, please refund ₹1200 Reference 166",Billing
+T0167,The login page crashes and I cannot access my account Reference 167,Technical
+T0168,Please cancel my subscription before renewal Reference 168,Account
+T0169,I forgot my password and need a reset Reference 169,Technical
+T0170,I forgot my password and need a reset Reference 170,Technical
+T0171,My payment failed but money was deducted Reference 171,Billing
+T0172,URGENT service outage: our team cannot work Reference 172,Technical
+T0173,The app has a bug when exporting reports Reference 173,Technical
+T0174,My payment failed but money was deducted Reference 174,Billing
+T0175,"I was charged twice for my invoice, please refund ₹1200 Reference 175",Billing
+T0176,The login page crashes and I cannot access my account Reference 176,Technical
+T0177,Please cancel my subscription before renewal Reference 177,Account
+T0178,"I was charged twice for my invoice, please refund ₹1200 Reference 178",Billing
+T0179,URGENT service outage: our team cannot work Reference 179,Technical
+T0180,"Thanks, your support team was excellent Reference 180",General
+T0181,Please cancel my subscription before renewal Reference 181,Account
+T0182,I forgot my password and need a reset Reference 182,Technical
+T0183,I forgot my password and need a reset Reference 183,Technical
+T0184,The login page crashes and I cannot access my account Reference 184,Technical
+T0185,The login page crashes and I cannot access my account Reference 185,Technical
+T0186,Please cancel my subscription before renewal Reference 186,Account
+T0187,URGENT service outage: our team cannot work Reference 187,Technical
+T0188,The login page crashes and I cannot access my account Reference 188,Technical
+T0189,The login page crashes and I cannot access my account Reference 189,Technical
+T0190,"Thanks, your support team was excellent Reference 190",General
+T0191,The login page crashes and I cannot access my account Reference 191,Technical
+T0192,The login page crashes and I cannot access my account Reference 192,Technical
+T0193,My payment failed but money was deducted Reference 193,Billing
+T0194,My payment failed but money was deducted Reference 194,Billing
+T0195,I forgot my password and need a reset Reference 195,Technical
+T0196,"Thanks, your support team was excellent Reference 196",General
+T0197,URGENT service outage: our team cannot work Reference 197,Technical
+T0198,I forgot my password and need a reset Reference 198,Technical
+T0199,"Thanks, your support team was excellent Reference 199",General
+T0200,"I was charged twice for my invoice, please refund ₹1200 Reference 200",Billing
+T0201,I forgot my password and need a reset Reference 201,Technical
+T0202,The app has a bug when exporting reports Reference 202,Technical
+T0203,The app has a bug when exporting reports Reference 203,Technical
+T0204,Please cancel my subscription before renewal Reference 204,Account
+T0205,Please cancel my subscription before renewal Reference 205,Account
+T0206,Please cancel my subscription before renewal Reference 206,Account
+T0207,"I was charged twice for my invoice, please refund ₹1200 Reference 207",Billing
+T0208,Please cancel my subscription before renewal Reference 208,Account
+T0209,Please cancel my subscription before renewal Reference 209,Account
+T0210,URGENT service outage: our team cannot work Reference 210,Technical
+T0211,My payment failed but money was deducted Reference 211,Billing
+T0212,"I was charged twice for my invoice, please refund ₹1200 Reference 212",Billing
+T0213,Please cancel my subscription before renewal Reference 213,Account
+T0214,The login page crashes and I cannot access my account Reference 214,Technical
+T0215,My payment failed but money was deducted Reference 215,Billing
+T0216,Please cancel my subscription before renewal Reference 216,Account
+T0217,The login page crashes and I cannot access my account Reference 217,Technical
+T0218,My payment failed but money was deducted Reference 218,Billing
+T0219,URGENT service outage: our team cannot work Reference 219,Technical
+T0220,The login page crashes and I cannot access my account Reference 220,Technical
+T0221,Please cancel my subscription before renewal Reference 221,Account
+T0222,URGENT service outage: our team cannot work Reference 222,Technical
+T0223,URGENT service outage: our team cannot work Reference 223,Technical
+T0224,"I was charged twice for my invoice, please refund ₹1200 Reference 224",Billing
+T0225,Please cancel my subscription before renewal Reference 225,Account
+T0226,The app has a bug when exporting reports Reference 226,Technical
+T0227,URGENT service outage: our team cannot work Reference 227,Technical
+T0228,Please cancel my subscription before renewal Reference 228,Account
+T0229,I forgot my password and need a reset Reference 229,Technical
+T0230,"Thanks, your support team was excellent Reference 230",General
+T0231,I forgot my password and need a reset Reference 231,Technical
+T0232,Please cancel my subscription before renewal Reference 232,Account
+T0233,"Thanks, your support team was excellent Reference 233",General
+T0234,"I was charged twice for my invoice, please refund ₹1200 Reference 234",Billing
+T0235,"I was charged twice for my invoice, please refund ₹1200 Reference 235",Billing
+T0236,URGENT service outage: our team cannot work Reference 236,Technical
+T0237,My payment failed but money was deducted Reference 237,Billing
+T0238,The login page crashes and I cannot access my account Reference 238,Technical
+T0239,"I was charged twice for my invoice, please refund ₹1200 Reference 239",Billing
+T0240,"Thanks, your support team was excellent Reference 240",General
+T0241,"Thanks, your support team was excellent Reference 241",General
+T0242,URGENT service outage: our team cannot work Reference 242,Technical
+T0243,My payment failed but money was deducted Reference 243,Billing
+T0244,The app has a bug when exporting reports Reference 244,Technical
+T0245,The app has a bug when exporting reports Reference 245,Technical
+T0246,"Thanks, your support team was excellent Reference 246",General
+T0247,I forgot my password and need a reset Reference 247,Technical
+T0248,My payment failed but money was deducted Reference 248,Billing
+T0249,"I was charged twice for my invoice, please refund ₹1200 Reference 249",Billing
+T0250,Please cancel my subscription before renewal Reference 250,Account
+T0251,The app has a bug when exporting reports Reference 251,Technical
+T0252,URGENT service outage: our team cannot work Reference 252,Technical
+T0253,"I was charged twice for my invoice, please refund ₹1200 Reference 253",Billing
+T0254,URGENT service outage: our team cannot work Reference 254,Technical
+T0255,"I was charged twice for my invoice, please refund ₹1200 Reference 255",Billing
+T0256,Please cancel my subscription before renewal Reference 256,Account
+T0257,I forgot my password and need a reset Reference 257,Technical
+T0258,I forgot my password and need a reset Reference 258,Technical
+T0259,The app has a bug when exporting reports Reference 259,Technical
+T0260,The app has a bug when exporting reports Reference 260,Technical
+T0261,I forgot my password and need a reset Reference 261,Technical
+T0262,"Thanks, your support team was excellent Reference 262",General
+T0263,The app has a bug when exporting reports Reference 263,Technical
+T0264,The app has a bug when exporting reports Reference 264,Technical
+T0265,I forgot my password and need a reset Reference 265,Technical
+T0266,My payment failed but money was deducted Reference 266,Billing
+T0267,"I was charged twice for my invoice, please refund ₹1200 Reference 267",Billing
+T0268,"I was charged twice for my invoice, please refund ₹1200 Reference 268",Billing
+T0269,URGENT service outage: our team cannot work Reference 269,Technical
+T0270,"I was charged twice for my invoice, please refund ₹1200 Reference 270",Billing
+T0271,My payment failed but money was deducted Reference 271,Billing
+T0272,I forgot my password and need a reset Reference 272,Technical
+T0273,"Thanks, your support team was excellent Reference 273",General
+T0274,"Thanks, your support team was excellent Reference 274",General
+T0275,I forgot my password and need a reset Reference 275,Technical
+T0276,Please cancel my subscription before renewal Reference 276,Account
+T0277,"Thanks, your support team was excellent Reference 277",General
+T0278,I forgot my password and need a reset Reference 278,Technical
+T0279,"I was charged twice for my invoice, please refund ₹1200 Reference 279",Billing
+T0280,My payment failed but money was deducted Reference 280,Billing
+T0281,My payment failed but money was deducted Reference 281,Billing
+T0282,The login page crashes and I cannot access my account Reference 282,Technical
+T0283,The login page crashes and I cannot access my account Reference 283,Technical
+T0284,URGENT service outage: our team cannot work Reference 284,Technical
+T0285,The login page crashes and I cannot access my account Reference 285,Technical
+T0286,My payment failed but money was deducted Reference 286,Billing
+T0287,The login page crashes and I cannot access my account Reference 287,Technical
+T0288,Please cancel my subscription before renewal Reference 288,Account
+T0289,Please cancel my subscription before renewal Reference 289,Account
+T0290,Please cancel my subscription before renewal Reference 290,Account
+T0291,"Thanks, your support team was excellent Reference 291",General
+T0292,"I was charged twice for my invoice, please refund ₹1200 Reference 292",Billing
+T0293,The login page crashes and I cannot access my account Reference 293,Technical
+T0294,The app has a bug when exporting reports Reference 294,Technical
+T0295,The login page crashes and I cannot access my account Reference 295,Technical
+T0296,Please cancel my subscription before renewal Reference 296,Account
+T0297,"Thanks, your support team was excellent Reference 297",General
+T0298,The app has a bug when exporting reports Reference 298,Technical
+T0299,"I was charged twice for my invoice, please refund ₹1200 Reference 299",Billing
+T0300,URGENT service outage: our team cannot work Reference 300,Technical
+T0301,"Thanks, your support team was excellent Reference 301",General
+T0302,I forgot my password and need a reset Reference 302,Technical
+T0303,"I was charged twice for my invoice, please refund ₹1200 Reference 303",Billing
+T0304,I forgot my password and need a reset Reference 304,Technical
+T0305,The login page crashes and I cannot access my account Reference 305,Technical
+T0306,My payment failed but money was deducted Reference 306,Billing
+T0307,"I was charged twice for my invoice, please refund ₹1200 Reference 307",Billing
+T0308,I forgot my password and need a reset Reference 308,Technical
+T0309,My payment failed but money was deducted Reference 309,Billing
+T0310,"I was charged twice for my invoice, please refund ₹1200 Reference 310",Billing
+T0311,My payment failed but money was deducted Reference 311,Billing
+T0312,The app has a bug when exporting reports Reference 312,Technical
+T0313,The app has a bug when exporting reports Reference 313,Technical
+T0314,URGENT service outage: our team cannot work Reference 314,Technical
+T0315,My payment failed but money was deducted Reference 315,Billing
+T0316,"I was charged twice for my invoice, please refund ₹1200 Reference 316",Billing
+T0317,URGENT service outage: our team cannot work Reference 317,Technical
+T0318,Please cancel my subscription before renewal Reference 318,Account
+T0319,"Thanks, your support team was excellent Reference 319",General
+T0320,Please cancel my subscription before renewal Reference 320,Account
+T0321,URGENT service outage: our team cannot work Reference 321,Technical
+T0322,My payment failed but money was deducted Reference 322,Billing
+T0323,I forgot my password and need a reset Reference 323,Technical
+T0324,URGENT service outage: our team cannot work Reference 324,Technical
+T0325,The app has a bug when exporting reports Reference 325,Technical
+T0326,"Thanks, your support team was excellent Reference 326",General
+T0327,Please cancel my subscription before renewal Reference 327,Account
+T0328,Please cancel my subscription before renewal Reference 328,Account
+T0329,The app has a bug when exporting reports Reference 329,Technical
+T0330,My payment failed but money was deducted Reference 330,Billing
+T0331,The app has a bug when exporting reports Reference 331,Technical
+T0332,My payment failed but money was deducted Reference 332,Billing
+T0333,The app has a bug when exporting reports Reference 333,Technical
+T0334,URGENT service outage: our team cannot work Reference 334,Technical
+T0335,I forgot my password and need a reset Reference 335,Technical
+T0336,URGENT service outage: our team cannot work Reference 336,Technical
+T0337,URGENT service outage: our team cannot work Reference 337,Technical
+T0338,"I was charged twice for my invoice, please refund ₹1200 Reference 338",Billing
+T0339,The app has a bug when exporting reports Reference 339,Technical
+T0340,"Thanks, your support team was excellent Reference 340",General
+T0341,"Thanks, your support team was excellent Reference 341",General
+T0342,URGENT service outage: our team cannot work Reference 342,Technical
+T0343,My payment failed but money was deducted Reference 343,Billing
+T0344,Please cancel my subscription before renewal Reference 344,Account
+T0345,"I was charged twice for my invoice, please refund ₹1200 Reference 345",Billing
+T0346,The login page crashes and I cannot access my account Reference 346,Technical
+T0347,The login page crashes and I cannot access my account Reference 347,Technical
+T0348,The login page crashes and I cannot access my account Reference 348,Technical
+T0349,URGENT service outage: our team cannot work Reference 349,Technical
+T0350,Please cancel my subscription before renewal Reference 350,Account
+T0351,I forgot my password and need a reset Reference 351,Technical
+T0352,"Thanks, your support team was excellent Reference 352",General
+T0353,The login page crashes and I cannot access my account Reference 353,Technical
+T0354,The app has a bug when exporting reports Reference 354,Technical
+T0355,My payment failed but money was deducted Reference 355,Billing
+T0356,"Thanks, your support team was excellent Reference 356",General
+T0357,URGENT service outage: our team cannot work Reference 357,Technical
+T0358,URGENT service outage: our team cannot work Reference 358,Technical
+T0359,The login page crashes and I cannot access my account Reference 359,Technical
+T0360,The login page crashes and I cannot access my account Reference 360,Technical
+T0361,"I was charged twice for my invoice, please refund ₹1200 Reference 361",Billing
+T0362,The login page crashes and I cannot access my account Reference 362,Technical
+T0363,"Thanks, your support team was excellent Reference 363",General
+T0364,The login page crashes and I cannot access my account Reference 364,Technical
+T0365,My payment failed but money was deducted Reference 365,Billing
+T0366,The login page crashes and I cannot access my account Reference 366,Technical
+T0367,The app has a bug when exporting reports Reference 367,Technical
+T0368,The app has a bug when exporting reports Reference 368,Technical
+T0369,My payment failed but money was deducted Reference 369,Billing
+T0370,Please cancel my subscription before renewal Reference 370,Account
+T0371,The login page crashes and I cannot access my account Reference 371,Technical
+T0372,URGENT service outage: our team cannot work Reference 372,Technical
+T0373,The app has a bug when exporting reports Reference 373,Technical
+T0374,I forgot my password and need a reset Reference 374,Technical
+T0375,The login page crashes and I cannot access my account Reference 375,Technical
+T0376,The login page crashes and I cannot access my account Reference 376,Technical
+T0377,"Thanks, your support team was excellent Reference 377",General
+T0378,My payment failed but money was deducted Reference 378,Billing
+T0379,I forgot my password and need a reset Reference 379,Technical
+T0380,My payment failed but money was deducted Reference 380,Billing
+T0381,Please cancel my subscription before renewal Reference 381,Account
+T0382,Please cancel my subscription before renewal Reference 382,Account
+T0383,Please cancel my subscription before renewal Reference 383,Account
+T0384,My payment failed but money was deducted Reference 384,Billing
+T0385,"Thanks, your support team was excellent Reference 385",General
+T0386,My payment failed but money was deducted Reference 386,Billing
+T0387,The app has a bug when exporting reports Reference 387,Technical
+T0388,"Thanks, your support team was excellent Reference 388",General
+T0389,"Thanks, your support team was excellent Reference 389",General
+T0390,"I was charged twice for my invoice, please refund ₹1200 Reference 390",Billing
+T0391,"I was charged twice for my invoice, please refund ₹1200 Reference 391",Billing
+T0392,"I was charged twice for my invoice, please refund ₹1200 Reference 392",Billing
+T0393,Please cancel my subscription before renewal Reference 393,Account
+T0394,"I was charged twice for my invoice, please refund ₹1200 Reference 394",Billing
+T0395,URGENT service outage: our team cannot work Reference 395,Technical
+T0396,"I was charged twice for my invoice, please refund ₹1200 Reference 396",Billing
+T0397,URGENT service outage: our team cannot work Reference 397,Technical
+T0398,Please cancel my subscription before renewal Reference 398,Account
+T0399,The app has a bug when exporting reports Reference 399,Technical
+T0400,The app has a bug when exporting reports Reference 400,Technical
+T0401,URGENT service outage: our team cannot work Reference 401,Technical
+T0402,My payment failed but money was deducted Reference 402,Billing
+T0403,My payment failed but money was deducted Reference 403,Billing
+T0404,"I was charged twice for my invoice, please refund ₹1200 Reference 404",Billing
+T0405,My payment failed but money was deducted Reference 405,Billing
+T0406,"I was charged twice for my invoice, please refund ₹1200 Reference 406",Billing
+T0407,"Thanks, your support team was excellent Reference 407",General
+T0408,The app has a bug when exporting reports Reference 408,Technical
+T0409,"Thanks, your support team was excellent Reference 409",General
+T0410,Please cancel my subscription before renewal Reference 410,Account
+T0411,"Thanks, your support team was excellent Reference 411",General
+T0412,The login page crashes and I cannot access my account Reference 412,Technical
+T0413,"I was charged twice for my invoice, please refund ₹1200 Reference 413",Billing
+T0414,Please cancel my subscription before renewal Reference 414,Account
+T0415,"I was charged twice for my invoice, please refund ₹1200 Reference 415",Billing
+T0416,URGENT service outage: our team cannot work Reference 416,Technical
+T0417,"I was charged twice for my invoice, please refund ₹1200 Reference 417",Billing
+T0418,The app has a bug when exporting reports Reference 418,Technical
+T0419,The login page crashes and I cannot access my account Reference 419,Technical
+T0420,The login page crashes and I cannot access my account Reference 420,Technical
+T0421,"I was charged twice for my invoice, please refund ₹1200 Reference 421",Billing
+T0422,URGENT service outage: our team cannot work Reference 422,Technical
+T0423,"Thanks, your support team was excellent Reference 423",General
+T0424,The login page crashes and I cannot access my account Reference 424,Technical
+T0425,The login page crashes and I cannot access my account Reference 425,Technical
+T0426,Please cancel my subscription before renewal Reference 426,Account
+T0427,The app has a bug when exporting reports Reference 427,Technical
+T0428,The app has a bug when exporting reports Reference 428,Technical
+T0429,"Thanks, your support team was excellent Reference 429",General
+T0430,"Thanks, your support team was excellent Reference 430",General
+T0431,"I was charged twice for my invoice, please refund ₹1200 Reference 431",Billing
+T0432,"I was charged twice for my invoice, please refund ₹1200 Reference 432",Billing
+T0433,I forgot my password and need a reset Reference 433,Technical
+T0434,"I was charged twice for my invoice, please refund ₹1200 Reference 434",Billing
+T0435,I forgot my password and need a reset Reference 435,Technical
+T0436,"Thanks, your support team was excellent Reference 436",General
+T0437,The app has a bug when exporting reports Reference 437,Technical
+T0438,I forgot my password and need a reset Reference 438,Technical
+T0439,The login page crashes and I cannot access my account Reference 439,Technical
+T0440,The app has a bug when exporting reports Reference 440,Technical
+T0441,Please cancel my subscription before renewal Reference 441,Account
+T0442,My payment failed but money was deducted Reference 442,Billing
+T0443,I forgot my password and need a reset Reference 443,Technical
+T0444,URGENT service outage: our team cannot work Reference 444,Technical
+T0445,I forgot my password and need a reset Reference 445,Technical
+T0446,"I was charged twice for my invoice, please refund ₹1200 Reference 446",Billing
+T0447,URGENT service outage: our team cannot work Reference 447,Technical
+T0448,"I was charged twice for my invoice, please refund ₹1200 Reference 448",Billing
+T0449,The app has a bug when exporting reports Reference 449,Technical
+T0450,"I was charged twice for my invoice, please refund ₹1200 Reference 450",Billing
+T0451,The app has a bug when exporting reports Reference 451,Technical
+T0452,"I was charged twice for my invoice, please refund ₹1200 Reference 452",Billing
+T0453,"I was charged twice for my invoice, please refund ₹1200 Reference 453",Billing
+T0454,The login page crashes and I cannot access my account Reference 454,Technical
+T0455,"Thanks, your support team was excellent Reference 455",General
+T0456,The login page crashes and I cannot access my account Reference 456,Technical
+T0457,The app has a bug when exporting reports Reference 457,Technical
+T0458,My payment failed but money was deducted Reference 458,Billing
+T0459,"I was charged twice for my invoice, please refund ₹1200 Reference 459",Billing
+T0460,Please cancel my subscription before renewal Reference 460,Account
+T0461,Please cancel my subscription before renewal Reference 461,Account
+T0462,Please cancel my subscription before renewal Reference 462,Account
+T0463,My payment failed but money was deducted Reference 463,Billing
+T0464,Please cancel my subscription before renewal Reference 464,Account
+T0465,"I was charged twice for my invoice, please refund ₹1200 Reference 465",Billing
+T0466,The login page crashes and I cannot access my account Reference 466,Technical
+T0467,URGENT service outage: our team cannot work Reference 467,Technical
+T0468,"I was charged twice for my invoice, please refund ₹1200 Reference 468",Billing
+T0469,The app has a bug when exporting reports Reference 469,Technical
+T0470,"I was charged twice for my invoice, please refund ₹1200 Reference 470",Billing
+T0471,URGENT service outage: our team cannot work Reference 471,Technical
+T0472,"I was charged twice for my invoice, please refund ₹1200 Reference 472",Billing
+T0473,"I was charged twice for my invoice, please refund ₹1200 Reference 473",Billing
+T0474,My payment failed but money was deducted Reference 474,Billing
+T0475,"I was charged twice for my invoice, please refund ₹1200 Reference 475",Billing
+T0476,"I was charged twice for my invoice, please refund ₹1200 Reference 476",Billing
+T0477,"Thanks, your support team was excellent Reference 477",General
+T0478,URGENT service outage: our team cannot work Reference 478,Technical
+T0479,"I was charged twice for my invoice, please refund ₹1200 Reference 479",Billing
+T0480,The login page crashes and I cannot access my account Reference 480,Technical
+T0481,I forgot my password and need a reset Reference 481,Technical
+T0482,"I was charged twice for my invoice, please refund ₹1200 Reference 482",Billing
+T0483,Please cancel my subscription before renewal Reference 483,Account
+T0484,The app has a bug when exporting reports Reference 484,Technical
+T0485,Please cancel my subscription before renewal Reference 485,Account
+T0486,"I was charged twice for my invoice, please refund ₹1200 Reference 486",Billing
+T0487,My payment failed but money was deducted Reference 487,Billing
+T0488,URGENT service outage: our team cannot work Reference 488,Technical
+T0489,I forgot my password and need a reset Reference 489,Technical
+T0490,"I was charged twice for my invoice, please refund ₹1200 Reference 490",Billing
+T0491,My payment failed but money was deducted Reference 491,Billing
+T0492,The app has a bug when exporting reports Reference 492,Technical
+T0493,The login page crashes and I cannot access my account Reference 493,Technical
+T0494,I forgot my password and need a reset Reference 494,Technical
+T0495,Please cancel my subscription before renewal Reference 495,Account
+T0496,"I was charged twice for my invoice, please refund ₹1200 Reference 496",Billing
+T0497,I forgot my password and need a reset Reference 497,Technical
+T0498,URGENT service outage: our team cannot work Reference 498,Technical
+T0499,URGENT service outage: our team cannot work Reference 499,Technical

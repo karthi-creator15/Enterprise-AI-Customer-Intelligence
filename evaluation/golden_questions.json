@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the employee onboarding process?",
+    "expected_topic": "onboarding"
+  },
+  {
+    "question": "How should annual leave be requested?",
+    "expected_topic": "leave"
+  },
+  {
+    "question": "What are password standards?",
+    "expected_topic": "password"
+  },
+  {
+    "question": "How are refunds handled?",
+    "expected_topic": "refund"
+  },
+  {
+    "question": "Who approves sales discounts?",
+    "expected_topic": "discount"
+  },
+  {
+    "question": "What is the expense reimbursement process?",
+    "expected_topic": "expense"
+  },
+  {
+    "question": "What are remote work guidelines?",
+    "expected_topic": "remote work"
+  },
+  {
+    "question": "How should incidents be reported?",
+    "expected_topic": "incident"
+  },
+  {
+    "question": "What is the data retention process?",
+    "expected_topic": "retention"
+  },
+  {
+    "question": "How is information security handled?",
+    "expected_topic": "security"
+  },
+  {
+    "question": "What is the policy for employee onboarding?",
+    "expected_topic": "onboarding"
+  },
+  {
+    "question": "How do I request leave?",
+    "expected_topic": "leave"
+  },
+  {
+    "question": "What should I do about my password?",
+    "expected_topic": "password"
+  },
+  {
+    "question": "Can a customer get a refund?",
+    "expected_topic": "refund"
+  },
+  {
+    "question": "Who reviews discounts?",
+    "expected_topic": "discount"
+  },
+  {
+    "question": "How do employees claim expenses?",
+    "expected_topic": "expense"
+  },
+  {
+    "question": "Can employees work remotely?",
+    "expected_topic": "remote work"
+  },
+  {
+    "question": "How do we escalate an incident?",
+    "expected_topic": "incident"
+  },
+  {
+    "question": "How long is data retained?",
+    "expected_topic": "retention"
+  },
+  {
+    "question": "How do we protect information?",
+    "expected_topic": "security"
+  },
+  {
+    "question": "Explain onboarding requirements.",
+    "expected_topic": "onboarding"
+  },
+  {
+    "question": "Explain refund procedure.",
+    "expected_topic": "refund"
+  },
+  {
+    "question": "Explain incident response.",
+    "expected_topic": "incident"
+  },
+  {
+    "question": "Explain data retention.",
+    "expected_topic": "retention"
+  },
+  {
+    "question": "Explain password requirements.",
+    "expected_topic": "password"
+  }
+]

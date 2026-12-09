@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Enterprise AI | Customer Intelligence & Operations</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><h2>Enterprise AI</h2><p>Customer Intelligence<br>& Operations</p></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="sideNav" aria-label="Main navigation">
+      <a href="#overview" data-page="overview" class="nav-link active"><span>📊</span>Overview</a>
+      <a href="#customer" data-page="customer" class="nav-link"><span>👥</span>Customer Intelligence</a>
+      <a href="#data" data-page="data" class="nav-link"><span>🗄️</span>Data Engineering</a>
+      <a href="#ticket" data-page="ticket" class="nav-link"><span>🎫</span>Ticket AI</a>
+      <a href="#knowledge" data-page="knowledge" class="nav-link"><span>📚</span>Knowledge RAG</a>
+      <a href="#agent" data-page="agent" class="nav-link"><span>⚙️</span>Operations Agent</a>
+      <a href="#document" data-page="document" class="nav-link"><span>📄</span>Resume & Document AI</a>
+      <a href="#audit" data-page="audit" class="nav-link"><span>🛡️</span>Audit & Security</a>
+      <a href="#usage" data-page="usage" class="nav-link"><span>💳</span>Usage & Cost</a>
+    </nav>
+    <div class="sidebar-bottom"><span class="live-dot"></span> Local workspace <small>Development environment</small></div>
+  </aside>
+
+  <main>
+    <header class="topbar"><div><div class="eyebrow">ENTERPRISE WORKSPACE <span class="topbar-separator">/</span> CUSTOMER INTELLIGENCE & OPERATIONS</div><h1 id="pageTitle">Overview</h1><p id="pageSubtitle">A unified view of customer intelligence and business operations.</p></div><div class="topbar-tools"><span class="workspace-chip">LOCAL WORKSPACE</span><div class="system-status"><span class="live-dot"></span> Systems ready</div></div></header>
+
+    <section class="page active" id="page-overview" data-title="Overview" data-subtitle="A unified view of customer intelligence and business operations.">
+      <div class="metric-grid">
+        <article class="metric"><span class="metric-label">TOTAL CUSTOMERS</span><strong id="customers">—</strong><small>Historical customer records</small></article>
+        <article class="metric"><span class="metric-label">CHURN RATE</span><strong id="churn">—</strong><small>Observed historical churn</small></article>
+        <article class="metric"><span class="metric-label">AVG. MONTHLY SPEND</span><strong id="spend">—</strong><small>Average customer value</small></article>
+        <article class="metric"><span class="metric-label">TOTAL REVENUE</span><strong id="revenue">—</strong><small>Historical sales revenue</small></article>
+      </div>
+      <div class="welcome panel"><div><div class="eyebrow">PLATFORM OVERVIEW</div><h2>Welcome to Enterprise AI Operations</h2><p>Choose a workspace from the left navigation to work with support tickets, internal knowledge, business operations, or candidate documents. Each workspace opens on its own page.</p></div><div class="welcome-icon">✦</div></div>
+      <div class="quick-grid">
+        <a href="#customer" class="quick-card"><span>▥</span><b>Customer intelligence</b><small>Predict churn, forecast revenue and segment customers</small></a>
+        <a href="#data" class="quick-card"><span>▦</span><b>Data engineering</b><small>Inspect ingested datasets, data quality and EDA outputs</small></a>
+        <a href="#ticket" class="quick-card"><span>◈</span><b>Ticket intelligence</b><small>Classify and understand incoming support requests</small></a>
+        <a href="#knowledge" class="quick-card"><span>⌕</span><b>Knowledge assistant</b><small>Ask questions and retrieve cited internal information</small></a>
+        <a href="#agent" class="quick-card"><span>✧</span><b>Operations agent</b><small>Run business workflows with approval controls</small></a>
+        <a href="#document" class="quick-card"><span>▤</span><b>Resume analysis</b><small>Upload and evaluate resumes against a job description</small></a>
+      </div>
+    </section>
+
+    <section class="page" id="page-customer" data-title="Customer Intelligence" data-subtitle="Predict churn risk, estimate customer revenue and understand customer segments.">
+      <div class="metric-grid customer-metrics"><article class="metric"><span class="metric-label">CUSTOMER RECORDS</span><strong id="ciCustomers">—</strong><small>Loaded historical records</small></article><article class="metric"><span class="metric-label">OBSERVED CHURN</span><strong id="ciChurn">—</strong><small>Historical churn rate</small></article><article class="metric"><span class="metric-label">AVG. MONTHLY SPEND</span><strong id="ciSpend">—</strong><small>Average · dataset units</small></article><article class="metric"><span class="metric-label">TOTAL REVENUE</span><strong id="ciRevenue">—</strong><small>Historical · dataset units</small></article></div>
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">CUSTOMER RISK & VALUE</div><h2>Customer prediction workbench</h2><p>Enter customer attributes to run the trained churn, revenue and segmentation models.</p></div><span class="section-icon">▥</span></div>
+      <div class="form-grid"><div><label for="ciAge">Age</label><input id="ciAge" type="number" value="35" min="18" max="100"></div><div><label for="ciRegion">Region</label><select id="ciRegion"><option>North</option><option>South</option><option>East</option><option>West</option></select></div><div><label for="ciPlan">Plan</label><select id="ciPlan"><option>Basic</option><option>Pro</option><option>Enterprise</option></select></div><div><label for="ciTenure">Tenure (months)</label><input id="ciTenure" type="number" value="18" min="0"></div><div><label for="ciSpendInput">Monthly spend</label><input id="ciSpendInput" type="number" value="1200" min="0" step="0.01"></div><div><label for="ciCalls">Support calls</label><input id="ciCalls" type="number" value="2" min="0"></div><div><label for="ciSignup">Signup date</label><input id="ciSignup" type="date" value="2024-01-15"></div></div>
+      <div class="action-row"><button onclick="runCustomerPrediction('churn')">Predict churn risk</button><button class="secondary-button" onclick="runCustomerPrediction('revenue')">Forecast revenue</button><button class="secondary-button" onclick="runCustomerPrediction('segment')">Find customer segment</button></div><div class="result-wrap"><div class="result-title">MODEL PREDICTIONS</div><div id="customerResult" class="muted">Enter customer details and choose a prediction.</div></div></div>
+      <div class="panel model-panel"><div class="eyebrow">MODEL VALIDATION</div><h2>Training evaluation</h2><p>Metrics are loaded from the saved training report. Values reflect the supplied demonstration dataset.</p><div id="customerModelMetrics" class="muted">Training metrics will appear here.</div><div class="result-title">CUSTOMER SEGMENT DISTRIBUTION</div><div id="segmentDistribution" class="segment-bars">Segment information will appear here.</div></div>
+    </section>
+
+    <section class="page" id="page-data" data-title="Data Engineering" data-subtitle="Ingest, clean, enrich, integrate and analyse enterprise datasets.">
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">DATA FOUNDATION</div><h2>Ingestion & data quality</h2><p>Inspect CSV, Excel and JSON source files, record counts, duplicate rows and missing cells.</p></div><span class="section-icon">▦</span></div><div class="action-row"><button onclick="loadDataEngineering()">Refresh inventory <span>↻</span></button><button class="secondary-button" onclick="runDataWorkflow()">Run data workflow <span>→</span></button></div><div id="dataInventory" class="table-wrap">Loading data inventory…</div></div>
+      <div class="panel model-panel"><div class="eyebrow">DATA QUALITY & INTEGRATION</div><h2>Processing results</h2><p>Run the workflow to clean source data, create three join types, aggregate customer value and attempt configured REST enrichment.</p><div id="dataWorkflowResult" class="muted">No processing run in this session yet.</div></div>
+      <div class="panel model-panel"><div class="eyebrow">EXPLORATORY DATA ANALYSIS</div><h2>Generated visualisations</h2><p>Five dataset-aware Matplotlib charts. Charts explain zero missing values rather than rendering an empty plot.</p><div id="edaSummary" class="muted">EDA summary will appear here.</div><div id="edaGallery" class="eda-gallery"></div></div>
+    </section>
+
+    <section class="page" id="page-ticket" data-title="Ticket AI" data-subtitle="Classify incoming support tickets and inspect the model output.">
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">SUPPORT OPERATIONS</div><h2>Support ticket intelligence</h2><p>Enter a customer message to predict its category, priority and related signals.</p></div><span class="section-icon">◈</span></div><label for="ticketText">Incoming support ticket</label><textarea id="ticketText" placeholder="Example: I was charged twice for my subscription and need a refund..."></textarea><button onclick="ticket()">Classify ticket <span>→</span></button><div class="result-wrap"><div class="result-title">CLASSIFICATION RESULT</div><pre id="ticketResult">Your classification result will appear here.</pre></div></div>
+    </section>
+
+    <section class="page" id="page-knowledge" data-title="Knowledge RAG" data-subtitle="Search internal documents and get answers grounded in retrieved sources.">
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">INTERNAL KNOWLEDGE</div><h2>Knowledge assistant</h2><p>Ask about company policies, onboarding, procedures, refunds and other indexed documents.</p></div><span class="section-icon">⌕</span></div><label for="question">Your question</label><textarea id="question" placeholder="What is the employee leave policy? Include the source and page... "></textarea><button onclick="ask()">Search & answer <span>→</span></button><div class="result-wrap"><div class="result-title">ANSWER & SOURCE CITATIONS</div><pre id="ragResult">Your cited answer will appear here.</pre></div></div>
+    </section>
+
+    <section class="page" id="page-agent" data-title="Operations Agent" data-subtitle="Execute multi-step business workflows with guardrails and human approval.">
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">BUSINESS AUTOMATION</div><h2>Business operations agent</h2><p>Describe the business task. Actions that write records or send messages require human approval.</p></div><span class="section-icon">✧</span></div><label for="goal">Business objective</label><textarea id="goal" placeholder="Example: Draft an email to customer CUST-1001 about the delayed order. Do not send until approved."></textarea><button onclick="runAgent()">Run operations agent <span>→</span></button><div class="result-wrap"><div class="result-title">AGENT EXECUTION</div><pre id="agentResult">Agent steps and observations will appear here.</pre><div id="approvals"></div></div></div>
+    </section>
+
+    <section class="page" id="page-usage" data-title="Usage & Cost" data-subtitle="Monitor LLM token consumption, estimated spend and configured budget controls.">
+      <div class="metric-grid usage-metrics">
+        <article class="metric"><span class="metric-label">ESTIMATED MONTHLY COST</span><strong id="usageCost">$0.0000</strong><small id="usageMonth">Current month</small></article>
+        <article class="metric"><span class="metric-label">TOTAL TOKENS</span><strong id="usageTokens">0</strong><small id="usageRequests">0 recorded requests</small></article>
+        <article class="metric"><span class="metric-label">BUDGET REMAINING</span><strong id="usageRemaining">$10.00</strong><small>Current monthly budget</small></article>
+        <article class="metric"><span class="metric-label">BUDGET USED</span><strong id="usagePercent">0.0%</strong><small>Estimated spend / budget</small></article>
+      </div>
+      <div class="panel usage-budget-panel">
+        <div class="section-heading"><div><div class="eyebrow">COST GOVERNANCE</div><h2>Monthly budget control</h2><p>Set the monthly spend ceiling. New LLM requests are blocked when their estimated cost would exceed the remaining budget or the configured per-run cap.</p></div><span class="section-icon">$</span></div>
+        <div class="usage-budget-layout">
+          <div>
+            <label for="monthlyBudget">Monthly budget (USD)</label>
+            <input id="monthlyBudget" type="number" min="0.01" max="1000000" step="0.01" value="10.00">
+            <div class="budget-track"><span id="usageBudgetBar"></span></div>
+            <div class="usage-feedback" id="usageFeedback" aria-live="polite">Usage records are saved to the application database.</div>
+          </div>
+          <div class="usage-actions"><button onclick="saveUsageBudget()">Save budget</button><button class="secondary-button" onclick="loadUsageDashboard()">Refresh usage ↻</button></div>
+        </div>
+        <div class="usage-limits">
+          <div><span>PER-RUN TOKEN CAP</span><strong id="usageTokenCap">—</strong></div>
+          <div><span>PER-RUN COST CAP</span><strong id="usageCostCap">—</strong></div>
+          <div><span>INPUT RATE / 1K TOKENS</span><strong id="usageInputRate">—</strong></div>
+          <div><span>OUTPUT RATE / 1K TOKENS</span><strong id="usageOutputRate">—</strong></div>
+        </div>
+        <p class="audit-note">Costs are estimates based on the configured input/output rates. Local Ollama has no per-token provider charge by default, so its estimated API cost is $0. Configure hosted-model rates in .env when applicable. Per-run caps are configured in .env using MAX_RUN_TOKENS and MAX_RUN_COST_USD.</p>
+      </div>
+      <div class="panel usage-history-panel">
+        <div class="section-heading"><div><div class="eyebrow">USAGE LEDGER</div><h2>Recent AI requests</h2><p>Persisted prompt/completion token counts, estimated cost and request status.</p></div><span class="section-icon">▤</span></div>
+        <div id="usageTable" class="table-wrap"><div class="muted" style="padding:16px">Loading usage records…</div></div>
+      </div>
+    </section>
+
+    <section class="page" id="page-audit" data-title="Audit & Security" data-subtitle="Review persisted agent activity, human decisions and security events.">
+      <div class="metric-grid audit-metrics">
+        <article class="metric"><span class="metric-label">TOTAL AUDIT EVENTS</span><strong id="auditTotal">—</strong><small>Persisted records</small></article>
+        <article class="metric"><span class="metric-label">SECURITY EVENTS</span><strong id="auditSecurity">—</strong><small>Blocked or security-related events</small></article>
+        <article class="metric"><span class="metric-label">APPROVAL EVENTS</span><strong id="auditApprovals">—</strong><small>Human approval decisions</small></article>
+        <article class="metric"><span class="metric-label">REJECTIONS</span><strong id="auditRejections">—</strong><small>Rejected actions</small></article>
+      </div>
+      <div class="panel audit-panel">
+        <div class="section-heading"><div><div class="eyebrow">GOVERNANCE & TRACEABILITY</div><h2>Audit event history</h2><p>Events are read from the application database. This page does not execute or modify recorded actions.</p></div><span class="section-icon">◉</span></div>
+        <div class="audit-toolbar"><div><label for="auditSearch">Search audit records</label><input id="auditSearch" type="search" placeholder="Search event type or event details..."></div><div><label for="auditEventFilter">Event type</label><select id="auditEventFilter"><option value="all">All events</option><option value="agent_run">Agent run</option><option value="human_approval">Human approval</option><option value="prompt_injection_blocked">Prompt injection blocked</option></select></div></div>
+        <div class="action-row"><button onclick="loadAuditLogs()">Refresh logs <span>↻</span></button><button class="secondary-button" onclick="exportAuditLogs()">Export CSV <span>↓</span></button></div>
+        <div id="auditFeedback" class="audit-feedback" aria-live="polite"></div>
+        <div id="auditTable" class="table-wrap"><div class="muted" style="padding:16px">Loading audit records…</div></div>
+        <p class="audit-note">Audit history is limited to the most recent 500 matching records. Access is protected by the same API key as the rest of the application.</p>
+      </div>
+    </section>
+
+
+    <section class="page" id="page-document" data-title="Resume & Document AI" data-subtitle="Evaluate resumes and feedback documents using structured AI extraction.">
+      <div class="panel"><div class="section-heading"><div><div class="eyebrow">TALENT & DOCUMENT INTELLIGENCE</div><h2>Resume / document analysis</h2><p>Upload a PDF or TXT resume/evaluation, or paste its contents. Add a job description for role-fit analysis.</p></div><span class="section-icon">▤</span></div><label for="resumeFile">Upload resume or evaluation document</label><input id="resumeFile" class="file-input" type="file" accept=".pdf,.txt,application/pdf,text/plain"><div class="file-hint">Supported formats: PDF and TXT · Or paste document text below</div><label for="docText">Document text</label><textarea id="docText" placeholder="Paste resume, candidate feedback or evaluation text here..."></textarea><label for="job">Target job description <span class="optional">OPTIONAL</span></label><textarea id="job" class="short-textarea" placeholder="Paste the job description to evaluate candidate suitability..."></textarea><button onclick="analyze()">Analyze document <span>→</span></button><div class="result-wrap"><div class="result-title">STRUCTURED ANALYSIS</div><pre id="docResult">Candidate attributes, suitability score, strengths and gaps will appear here.</pre></div></div>
+    </section>
+    <footer>Enterprise AI Operations <span>Protected API · Local assessment environment</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
