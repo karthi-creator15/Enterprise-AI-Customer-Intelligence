@@ -6,6 +6,7 @@ A local-first, end-to-end implementation of the supplied Yoho Technologies asses
 
 ```powershell
 py -3.11 -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
